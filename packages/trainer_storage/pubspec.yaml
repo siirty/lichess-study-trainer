@@ -8,5 +8,5 @@ dependencies:
   trainer_core:
     path: ../trainer_core
 dev_dependencies:
-  test: ^1.25.0
+  test: ^1.34.0
   sqflite_common_ffi: ^2.3.6
