@@ -7,7 +7,7 @@ dependencies:
   flutter:
     sdk: flutter
   chessground: ^11.1.0
-  dartchess: ^0.15.0
+  dartchess: ^0.15.1
   trainer_core:
     path: ../trainer_core
 dev_dependencies:
